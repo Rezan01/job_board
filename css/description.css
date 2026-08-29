@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    /* background-color: rgb(248, 248, 250) */
+}
+body{
+    background-color:rgb(239, 239, 253) ;
+}
+#logo-img {
+    padding-left: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(255, 255, 255);
+
+    padding: 10px 20px 15px 20px;
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding-top: 8px;
+
+
+}
+
+nav li {
+    padding: 7px;
+    border-radius: 5px;
+    font-weight: 600;
+
+}
+
+nav li:hover {
+    background-color: rgb(73, 73, 249);
+    color: white;
+    transition: 0.1s;
+}
+
+nav li:active {
+    background-color: rgb(0, 0, 255);
+}
+
+#nav-button {
+    padding-top: 8px;
+    padding-right: 40px;
+
+}
+
+#post-btn {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border-color: hsl(240, 84%, 74%);
+    border-width: 2px;
+    background-color: white;
+
+}
+
+#post-btn:hover {
+    background-color: rgb(45, 45, 255);
+    color: white;
+}
+
+#post-btn:active {
+    background-color: rgb(4, 4, 165);
+    color: white;
+}
+
+#sign-btn {
+    padding: 10px 15px;
+    border-radius: 6px;
+    background-color: rgb(45, 45, 255);
+    color: white;
+    border-style: none;
+    margin-left: 10px;
+}
+
+#sign-btn:hover {
+    background-color: rgb(17, 17, 196);
+    color: white;
+}
+
+#sign-btn:active {
+    background-color: rgb(4, 4, 165);
+    color: white;
+}
+
+
+#job-container {
+    background-color: white;
+    margin-top: 50px;
+    border-radius: 20px;
+    margin-left: 50px;
+    padding: 20px 35px;
+    width: 88%;
+
+}
+
+.job-card {
+    display: flex;
+}
+
+.company {}
+
+#google-logo {
+    margin-right: 40px;
+    padding-top: 20px;
+    width: 50px;
+}
+
+.job-info {
+    padding-top: 10px;
+
+
+}
+
+.job-meta {
+    margin-top: 20px;
+
+
+}
+
+.job-meta small {
+    margin-right: 10px;
+}
+
+#days {
+    margin-left: 50px;
+    width: 100%;
+    display: contents;
+}
+
+.skills {
+    padding-left: 40%;
+    padding-top: 10px;
+
+}
+
+.skills span {
+    margin-left: 3px;
+    background-color: rgb(213, 213, 255);
+    color: rgb(112, 112, 255);
+    border-radius: 5px;
+    padding: 3px 4px;
+    font-size: smaller;
+}
+
+.save-btn {
+    border: none;
+    height: 20px;
+    width: 30px;
+    margin-top: 40px;
+    margin-left: 90px;
+    border-style: none;
+    background-color: white;
+
+
+}
+
+#save-icon {}
+
+#back {
+margin: 30px 0 20px 60px;
+    
+}
+#back a {
+color: black;
+    text-decoration: none;
+}
+.cards{
+    display: flex;
+}
+#requirment {
+    background-color: white;
+   margin: 20px;
+   padding: 20px;
+   border-radius: 10px;
+   width: 800px;
+   margin-left: 51px;
+   
+}
+.text{
+    font-size:14px;
+    padding-top: 10px;
+    line-height: 19px;
+    padding-bottom: 20px;
+}
+#requirment ul{
+    margin-left: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 14px;
+        padding-top: 10px;
+        line-height: 19px;
+    
+}
+#overview{
+    background-color: white;
+margin: 20px;
+width:200px;
+padding: 20px;
+border-radius: 10px;
+margin-left: 51px;
+
+}
+#overview th,td{
+    padding-right: 30px;
+    line-height: 25px;
+    color: rgb(80, 79, 78);
+    font-size:14px;
+}
+#company{
+    background-color: white;
+margin: 20px;
+padding: 20px;
+border-radius: 10px;
+width: 200px;
+margin-left: 51px;
+    line-height: 19px;
+}
+.google-card{
+    color: rgb(53, 52, 51);
+    font-size:medium;
+
+}
+#card-p{
+    font-size:small;
+    padding-top:8px;
+    padding-bottom: 15px;
+    
+}
+#company a {
+    color: black;
+    text-decoration: none;
+    font-size:smaller;
+   
+}
+#company img{
+    padding-top: 8px;
+    padding-bottom: 5px;
+}

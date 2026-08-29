@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Board</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <nav>
+        <img id="logo-img" src="img/logo.png" alt="logo" width="100px" height="auto">
+        <ul>
+            <li>Jobs</li>
+            <li>About</li>
+            <li>How it Works</li>
+        </ul>
+        <div id="nav-button">
+        <button id="post-btn">Post a job</button>
+        <button id="sign-btn">Sign in</button>
+        </div>
+    </nav>
+    <main>
+        <section id="hero-section">
+            <div id="hero-text">
+            <h1>Find your next <br><span>opportunity</span></h1>
+       <p>search 10,000+ jobs from top companies <br>and find the perfect fit.</p>
+</div>
+       <img id="hero-img" src="img/hero.png" alt="mainimage" width="350px">
+        </section>
+        <section id="search-box-mom">
+            <div class="search-box">
+            <input id="search-input" type="text" placeholder="search job title,company,or keyword...">
+            <img id="search-icon"src="img/search.png" alt="search icon" width="16px" height="16px">
+            </div>
+            <div class="location-box">
+            <input id="location-input" type="text" placeholder="Location(e.g remote, USA)">
+          <img id="location-icon" src="img/location.png" alt="location icon" width="20px" height="20px">  
+        </div>
+          <button id="search-btn">Search</button>
+        </section>
+        <section id="catagory-box">
+            <button  class="catagory">
+                <span >All Jobs</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span >Frontend</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span>Backend</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span >Fullstack</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span >Design</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span >Devops</span><br>
+                <span>120</span>
+            </button>
+            
+            <button  class="catagory">
+                <span>Remote</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span>Full Time</span><br>
+                <span>120</span>
+            </button>
+            <button  class="catagory">
+                <span>Part Time</span><br>
+                <span>120</span>
+            </button>
+        </section>
+        <section>
+            <div class="jobfound">
+                <p>20 Jobs found</p>
+                <div id="sorting">
+                <p>sort by:</p>
+                <select>
+                    <option>Most Recent</option>
+                    <option>Salary: High to Low</option>
+                    <option>Salary: Low to High</option>
+                </select>
+                </div>
+            </div>
+          <div id="job-container">
+            <article class="job-card">
+            
+                <div class="company">
+                    <img id="google-logo" src="img/google.webp" alt="google logo" width="50px">
+                </div>
+            
+                <div class="job-info">
+                    <h2>Frontend Developer</h2>
+                    <p>Google</p>
+            
+                    <div class="job-meta">
+                        <small>Remote</small>
+                        <small>$80k-$110k</small>
+                        <small>Full Time</small>
+                        <small id="days">2 days ago</small>
+                    </div>
+                </div>
+            
+                <div class="skills">
+                    <span>JavaScript</span>
+                    <span>React</span>
+                    <span>CSS</span>
+                </div>
+            
+                <button class="save-btn">
+                    <img id="save-icon" src="img/save.png" alt="Save job" width="20px">
+                </button>
+            
+            </article>
+            </div>
+            
+        </section>
+    </main>
+    <footer></footer>
+<script src="index.js"></script>
+
+</body>
+</html>
